@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+{{> head}}
+<title>Connect your Instagram — {{brandName}}</title>
+<meta name="description" content="Connect your med spa's Instagram to {{brandName}} so missed DMs stop costing you bookings.">
+<meta property="og:title" content="Connect your Instagram — {{brandName}}">
+<meta property="og:description" content="Connect your med spa's Instagram to {{brandName}} so missed DMs stop costing you bookings.">
+<meta property="og:type" content="website">
+</head>
+<body>
+{{> header}}
+
+<main id="main" class="legal">
+  <div class="container legal-inner">
+    <p class="eyebrow">Connect</p>
+    <h1>Connect your Instagram</h1>
+    <p class="lede">I set up {{brandName}} on your Instagram so missed DMs stop costing you bookings. Connecting takes about two minutes, and I do it with you on a call.</p>
+
+    <section aria-labelledby="c-how">
+      <h2 id="c-how">How it works</h2>
+      <ol>
+        <li><strong>Book a 15-minute setup call.</strong> <a href="{{bookingHref}}">Pick a time that works for you</a>.</li>
+        <li><strong>On the call, you log in to Instagram and approve the connection.</strong> I never see your password.</li>
+        <li><strong>I link your account.</strong> {{brandName}} starts drafting replies for your DMs — nothing sends until you approve it.</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="c-permissions">
+      <h2 id="c-permissions">What {{brandName}} asks for</h2>
+      <ul>
+        <li><strong>Read your DMs</strong> (instagram_basic) — so it can see booking questions and draft a reply.</li>
+        <li><strong>Reply to your DMs</strong> (instagram_manage_messages) — only after you tap approve in Telegram. Nothing sends on its own.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="c-never">
+      <h2 id="c-never">What {{brandName}} never does</h2>
+      <p>It never books appointments or takes payments. It never sends a DM on its own. It never answers medical or post-treatment messages — those go straight to you.</p>
+    </section>
+
+    <section aria-labelledby="c-disconnect">
+      <h2 id="c-disconnect">Disconnect anytime</h2>
+      <p>Your Instagram account is yours. You can disconnect {{brandName}} at any time. To disconnect or ask for your data to be deleted, email me at <a href="{{mailtoUrl}}">{{email}}</a>.</p>
+    </section>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="{{bookingHref}}">Book a 15-minute setup call</a>
+      <a class="btn btn-secondary" href="{{instagramDmUrl}}">DM me on Instagram</a>
+    </div>
+  </div>
+</main>
+
+{{> footer}}
+</body>
+</html>

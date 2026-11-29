@@ -9,7 +9,7 @@ import config from "./site.config.mjs";
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const SRC = join(ROOT, "src");
 const DIST = join(ROOT, "dist");
-const PAGES = ["index.html", "privacy.html"];
+const PAGES = ["index.html", "privacy.html", "connect.html"];
 
 const errors = [];
 const warnings = [];
