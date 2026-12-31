@@ -26,7 +26,7 @@ const required = {
   brandName: "string", brandShortName: "string", ownerName: "string", ownerAge: "number", city: "string",
   serviceArea: "string", serviceAreaShort: "string", instagramHandle: "string",
   email: "string", phoneDisplay: "string", phoneE164: "string", bookingUrl: "string",
-  priceMonthly: "number", foundingPriceMonthly: "number", foundingSpots: "number", liveDemoEnabled: "boolean", photoPath: "string",
+  priceMonthly: "number", foundingPriceMonthly: "number", setupFee: "number", demoVideoEmbedUrl: "string", foundingSpots: "number", liveDemoEnabled: "boolean", photoPath: "string",
 };
 for (const [key, type] of Object.entries(required)) {
   if (typeof config[key] !== type) fail(`site.config.mjs: "${key}" must be a ${type}.`);
@@ -79,6 +79,8 @@ const values = {
   bookingHref,
   priceMonthly: String(config.priceMonthly),
   foundingPriceMonthly: String(config.foundingPriceMonthly),
+  setupFee: String(config.setupFee),
+  demoVideoEmbedUrl: config.demoVideoEmbedUrl,
   foundingSpots: String(config.foundingSpots),
   foundingSpotsWord: numberWord(config.foundingSpots),
   foundingSpotsWordCap: capitalize(numberWord(config.foundingSpots)),
@@ -91,7 +93,7 @@ const values = {
 values.metaDescription =
   `After-hours Instagram DM replies for med spas in ${values.serviceAreaShort}. Every reply is drafted with your ` +
   `booking link and sent only when you approve it; medical questions go straight to you. ` +
-  `Founding spas $${values.foundingPriceMonthly}/month.`;
+  `Founding spas $${values.setupFee} setup + $${values.foundingPriceMonthly}/month.`;
 
 const flags = { liveDemoEnabled: config.liveDemoEnabled, hasPhoto, hasOgImage, hasBookingUrl: Boolean(config.bookingUrl) };
 
