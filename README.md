@@ -1,3 +1,14 @@
+# ClearPulse
+
+Missed DMs are missed bookings. ClearPulse drafts after-hours Instagram DM replies for med spas from wording the owner approved, with the spa's booking link. Nothing sends until the owner, or someone she picks, taps Approve. Medical questions never get an automatic answer; they go straight to the owner.
+
+Live site: https://getclearpulse.me
+Demo: DM @getclearpulse on Instagram, or book a 15-minute demo from the site.
+
+Built and run by Bach Nguyen, CSULB. The system passed 31 of 31 test messages before launch. Founding spas: $100 setup + $200/month.
+
+---
+
 # ClearPulse site
 
 A static, one-page marketing site plus a privacy page for ClearPulse. It has no dependencies and needs Node 18 or newer.
